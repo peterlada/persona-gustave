@@ -1,0 +1,17 @@
+{
+  "name": "persona-gustave",
+  "description": "A native French speaker, and a stickler for the language, who reviews French flashcards and teaching material word by word.",
+  "author": {
+    "name": "peterlada",
+    "url": "https://github.com/peterlada"
+  },
+  "homepage": "https://github.com/peterlada/persona-gustave",
+  "repository": "https://github.com/peterlada/persona-gustave",
+  "license": "MIT",
+  "keywords": [
+    "french",
+    "flashcards",
+    "language-learning",
+    "proofreading"
+  ]
+}

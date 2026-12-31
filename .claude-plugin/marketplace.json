@@ -1,0 +1,14 @@
+{
+  "name": "persona-gustave",
+  "owner": {
+    "name": "peterlada"
+  },
+  "description": "A native French speaker, and a stickler for the language, who reviews French flashcards and teaching material word by word.",
+  "plugins": [
+    {
+      "name": "persona-gustave",
+      "source": "./",
+      "description": "A native French speaker, and a stickler for the language, who reviews French flashcards and teaching material word by word."
+    }
+  ]
+}
