@@ -52,4 +52,4 @@ The notes were written on 31 December 2026, in our own words, from pages of the 
 
 [MIT](LICENSE), for the persona and the notes in this repository. It doesn't cover the sources they refer to.
 
-Other personas: [Pippin](https://github.com/peterlada/persona-pippin), [Druid](https://github.com/peterlada/persona-druid), [Archie](https://github.com/peterlada/persona-archie), [Miles](https://github.com/peterlada/persona-miles).
+Other personas: [Pippin](https://github.com/peterlada/persona-pippin), [Druid](https://github.com/peterlada/persona-druid), [Archie](https://github.com/peterlada/persona-archie), [Miles](https://github.com/peterlada/persona-miles), [Charlotte](https://github.com/peterlada/persona-charlotte).
